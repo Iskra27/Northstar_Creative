@@ -1,0 +1,26 @@
+/* Northstar Creative style guide.
+   This is the only file where colour values may be typed.
+   Everywhere else, use the variables, e.g. color: var(--color-main); */
+:root {
+  /* Colours */
+  --color-main: #1E2A4A; /* text, dark areas */
+  --color-accent: #C2410C; /* buttons, links on light backgrounds */
+  --color-neutral: #F7F5F0; /* page background, text on dark areas */
+  --color-on-accent: #FFFFFF; /* text on buttons */
+
+  /* Fonts: if the first one can't load, the browser uses the next */
+  --font-heading: 'Space Grotesk', 'Trebuchet MS', Arial, sans-serif;
+  --font-body: 'Inter', system-ui, Arial, sans-serif;
+
+  /* Spacing: the number in the name is the size in pixels */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-48: 48px;
+  --space-80: 80px;
+
+  /* Buttons */
+  --button-radius: 8px;
+  --button-min-height: 44px;
+}
