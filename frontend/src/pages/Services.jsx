@@ -5,7 +5,7 @@ function Services() {
   return (
     <main className="page">
       <h1>Services</h1>
-      <ul className="service-grid">
+      <ul className="card-grid">
         {services.map((service) => (
           <ServiceCard
             key={service.id}

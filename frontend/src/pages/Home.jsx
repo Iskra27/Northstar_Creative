@@ -16,7 +16,7 @@ function Home() {
         </Link>
       </header>
       <section className="page" aria-label="Our services">
-        <ul className="service-grid">
+        <ul className="card-grid">
           {services.map((service) => (
             <ServiceCard
               key={service.id}
