@@ -1,4 +1,5 @@
 import { Route, Routes } from 'react-router-dom'
+import Estimate from './pages/Estimate.jsx'
 import Home from './pages/Home.jsx'
 import Services from './pages/Services.jsx'
 
@@ -7,6 +8,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/services" element={<Services />} />
+      <Route path="/estimate" element={<Estimate />} />
     </Routes>
   )
 }

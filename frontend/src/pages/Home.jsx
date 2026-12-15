@@ -1,16 +1,31 @@
+import { Link } from 'react-router-dom'
+import ServiceCard from '../components/ServiceCard.jsx'
+import { services } from '../data/services.js'
+
 function Home() {
   return (
     <main>
       <header className="hero">
-        <h1>Northstar Creative - coming soon</h1>
-      </header>
-      <section className="samples">
+        <h1>Branding, websites and social media for your business</h1>
         <p>
-          Sample body text with a <a href="/">sample link</a>.
+          We help you look professional, get found online and keep in touch with
+          your customers.
         </p>
-        <button type="button" className="button">
-          Sample button
-        </button>
+        <Link to="/estimate" className="button">
+          Get an estimate
+        </Link>
+      </header>
+      <section className="page" aria-label="Our services">
+        <ul className="service-grid">
+          {services.map((service) => (
+            <ServiceCard
+              key={service.id}
+              name={service.name}
+              description={service.description}
+              linkTo="/services"
+            />
+          ))}
+        </ul>
       </section>
     </main>
   )

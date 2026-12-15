@@ -19,6 +19,10 @@ a {
 }
 
 .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   min-height: var(--button-min-height);
   padding: var(--space-8) var(--space-24);
   border: 0;
@@ -27,10 +31,11 @@ a {
   color: var(--color-on-accent);
   font: inherit;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
 }
 
-/* "Coming soon" page */
+/* Homepage: dark area at the top */
 .hero {
   padding: var(--space-80) var(--space-16);
   background: var(--color-main);
@@ -38,32 +43,33 @@ a {
   text-align: center;
 }
 
-.samples {
-  padding: var(--space-48) var(--space-16);
-  text-align: center;
+.hero p {
+  margin: var(--space-16) 0 var(--space-24);
 }
 
-.samples p {
-  margin: 0 0 var(--space-24);
-}
-
-/* Services page */
-.services {
+/* Page content area */
+.page {
   max-width: 1100px;
   margin: 0 auto;
   padding: var(--space-48) var(--space-16);
 }
 
+.page h1 {
+  margin-bottom: var(--space-24);
+}
+
+/* Service cards: Services page and homepage */
 .service-grid {
   display: grid;
   grid-template-columns: 1fr; /* phone: one column */
   gap: var(--space-24);
-  margin: var(--space-24) 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .service-card {
+  position: relative;
   padding: var(--space-24);
   border: 1px solid var(--color-main);
   border-radius: var(--space-8);
@@ -73,6 +79,13 @@ a {
   margin: 0 0 var(--space-8);
   font-family: var(--font-heading);
   line-height: 1.2;
+}
+
+/* Stretches the link so the whole card can be clicked or tapped */
+.service-card a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .service-card p {

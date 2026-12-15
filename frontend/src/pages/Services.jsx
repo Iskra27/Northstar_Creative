@@ -3,7 +3,7 @@ import { services } from '../data/services.js'
 
 function Services() {
   return (
-    <main className="services">
+    <main className="page">
       <h1>Services</h1>
       <ul className="service-grid">
         {services.map((service) => (
